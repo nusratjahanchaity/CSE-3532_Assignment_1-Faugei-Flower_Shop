@@ -1,0 +1,97 @@
+:root {
+    --color-primary: #e4673a;
+    --color-dark: #222222;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-dark);
+    background-color: #f4f7fb;
+}
+
+.text-primary { color: var(--color-primary); }
+.text-price { color: var(--color-dark); }
+.bg-primary { background-color: var(--color-primary); }
+.font-noto { font-family: Noto-serif;}
+
+.deal-card {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 200px;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s;
+    justify-content: center;
+}
+
+.deal-card:hover {
+    transform: scale(1.02);
+}
+
+.deal-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.deal-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+#deal-1 { background-image: url('assets/deal-bloom.png'); }
+#deal-2 { background-image: url('assets/deal-ana.png'); }
+#deal-3 {
+    background-image: url('assets/deal-zabo.png ');
+    height: 420px;
+}
+@media (max-width: 768px) {
+    #deal-3 { height: 200px; }
+}
+
+.newsletter-bg {
+    background-image: url('assets/news-letter-bg.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.newsletter-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 50, 80, 0.5);
+    z-index: 1;
+}
+
+.trusted-badge {
+    position: absolute;
+    top: -120px;
+    right: 60px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.trusted-seller-text {
+    font-size: 10px;
+    font-weight: bold;
+    color: #404040;
+    text-align: center;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
